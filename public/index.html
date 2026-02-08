@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ChatApp</title>
+  <link rel="stylesheet" href="css/index.css" />
+</head>
+<body>
+  <h1>Welcome to ChatApp</h1>
+  <br />
+  <div class="chat-container">
+    <header class="chat-header">
+      <h2> Chat App</h2>
+      <span class="status">Online</span>
+    </header>
+
+    <div class="chat-messages">
+      
+    </div>
+
+    <div class="chat-input">
+      <input type="text" id="clientMessageInput" placeholder="Type your message..." />
+      <button id="sendBtn">Send</button>
+    </div>
+  </div>
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
